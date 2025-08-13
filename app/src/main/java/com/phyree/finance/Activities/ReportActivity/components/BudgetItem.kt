@@ -82,5 +82,5 @@ fun BudgetItem(budget: BudgetDomain, index: Int) {
 @Composable
 @Preview
 fun BudgetItemPreview() {
-    BudgetItem(budget = BudgetDomain("Title", 12.0, 24.0), index = 0)
+    BudgetItem(budget = BudgetDomain("Food", 12.0, 24.0), index = 0)
 }
